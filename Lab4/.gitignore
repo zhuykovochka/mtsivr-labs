@@ -1,0 +1,8 @@
+bin/
+obj/
+*.bmp
+hand_*.stl
+hand_*.obj
+hand_*.ply
+hand_*.wrl
+hand_*.amf

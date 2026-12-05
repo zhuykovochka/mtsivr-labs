@@ -1,0 +1,43 @@
+{
+  "input": {
+    "file_name": "DepthMap_11.dat",
+    "z_scale": 1.0
+  },
+  "output": {
+    "file_name": "hand_lambert.stl",
+    "format": "stl",
+    "normals": "smooth",
+    "image": {
+      "file_name": "hand_lambert.bmp",
+      "width": 1000,
+      "height": 600,
+      "supersampling": 2,
+      "gamma": 2.2,
+      "background": [0.10, 0.12, 0.16]
+    },
+    "depth_image": "hand_depth.bmp",
+    "verify_readback": true
+  },
+  "reflection_model": {
+    "type": "lambert",
+    "base_color": [0.86, 0.72, 0.62],
+    "ambient": 0.12,
+    "diffuse": 0.85,
+    "specular": 0.5,
+    "shininess": 40.0,
+    "sigma": 0.6
+  },
+  "light": {
+    "direction": [-0.8, 0.7, 0.6],
+    "color": [1.0, 1.0, 1.0],
+    "intensity": 1.0
+  },
+  "camera": {
+    "projection": "perspective",
+    "fov_deg": 30.0,
+    "azimuth_deg": 0.0,
+    "elevation_deg": 0.0,
+    "distance_factor": 0.62,
+    "up": [0.0, 1.0, 0.0]
+  }
+}

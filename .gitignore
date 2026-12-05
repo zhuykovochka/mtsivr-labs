@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.blend1
+*.bmp
+hand_*.stl
+hand_*.obj
+hand_*.ply
+hand_*.wrl
+hand_*.amf
